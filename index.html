@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Walk on Water Media</title>
+<meta name="description" content="Walk on Water Media makes faith-filled media and apps that help people spend unhurried time in Scripture.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, warm, trustworthy small studio
+   IDEA: a letterpress card from a small faith studio, water at dawn
+   PICTURE: a drawn horizon of still water with a path of light across it
+   COLOUR and TYPE: warm paper, deep ink, dawn gold; Newsreader serif, Jost for small labels
+   LAYOUT: one column: name, scene, what we make, our app, contact, footer */
+:root{color-scheme:light dark;--paper:light-dark(#efece6,#171a22);--ink:light-dark(#1d1d1d,#eeeae2);--mute:light-dark(#6f6b64,#a29d93);--rule:light-dark(#d4d0c8,#343846);--gold:#e0a93b;--sea:light-dark(#2c3f5a,#9fb6d6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 Newsreader,Georgia,serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,20px)}
+header{padding:40px 0 10px;text-align:center}
+.eb{font:500 12px Jost,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);margin:0 0 12px}
+h1{font-weight:400;font-size:clamp(38px,8vw,60px);line-height:1.05;margin:0 0 14px;text-wrap:balance}
+.lede{font-size:clamp(19px,2.6vw,22px);font-style:italic;color:var(--mute);margin:0 auto;max-width:30em;text-wrap:balance}
+.scene{margin:34px 0 10px}.scene svg{display:block;width:100%;height:auto}
+section{padding:38px 0;border-top:1px solid var(--rule)}
+h2{font-weight:400;font-size:clamp(26px,4.5vw,34px);line-height:1.15;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:26px;margin-top:18px}
+.grid h3{font:500 13px Jost,sans-serif;letter-spacing:.18em;text-transform:uppercase;margin:0 0 6px}
+.grid p{margin:0;color:var(--mute);font-size:17px}
+.app{display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:center}
+.icon{width:120px;height:120px;border-radius:28px;background:#efece6;box-shadow:0 10px 30px rgba(0,0,0,.14),inset 0 0 0 1px rgba(0,0,0,.06);display:grid;grid-template-columns:repeat(4,1fr);padding:16px;gap:2px;font:500 18px Jost,sans-serif;color:#1d1d1d;position:relative;overflow:hidden}
+.icon span{display:grid;place-items:center}
+.icon i{position:absolute;left:12px;right:12px;top:41px;height:22px;border-radius:11px;background:rgba(255,205,0,.5)}
+.tag{display:inline-block;font:500 12px Jost,sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:6px 12px;border-radius:20px;border:1px solid var(--rule);color:var(--mute);margin-top:10px}
+a{color:var(--ink);text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:4px}
+.contact a{font-size:22px}
+footer{padding:30px 0 50px;border-top:1px solid var(--rule);font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between}
+@media(max-width:520px){.app{grid-template-columns:1fr}.icon{width:96px;height:96px;font-size:14px;padding:12px}.icon i{top:32px;height:18px}}
+</style></head><body>
+<div class="wrap">
+<header>
+<p class="eb">Walk on Water Media</p>
+<h1>Faith-filled media for unhurried hearts.</h1>
+<p class="lede">We make content and apps that help people slow down, open Scripture, and share it with the people they love.</p>
+<div class="scene" aria-hidden="true">
+<svg viewBox="0 0 760 240">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e3b8"/><stop offset="1" stop-color="#f3d38f"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b5577"/><stop offset="1" stop-color="#1f2f47"/></linearGradient>
+<linearGradient id="path" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe3a0" stop-opacity=".95"/><stop offset="1" stop-color="#ffe3a0" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="760" height="240" rx="22" fill="url(#sky)"/>
+<circle cx="380" cy="122" r="34" fill="#fff4d6"/>
+<path d="M0 122H760V218a22 22 0 0 1-22 22H22A22 22 0 0 1 0 218Z" fill="url(#sea)"/>
+<path d="M352 122h56l70 118H282Z" fill="url(#path)" opacity=".7"/>
+<g stroke="#ffe9b8" stroke-linecap="round" opacity=".55"><path d="M330 142h100M310 162h140M290 184h180M268 208h224"/></g>
+<g stroke="#9bb3d1" stroke-linecap="round" opacity=".35"><path d="M60 150h80M560 146h110M120 190h60M600 196h90"/></g>
+</svg>
+</div>
+</header>
+
+<section>
+<p class="eb">What we do</p>
+<h2>Content that points people back to the Word.</h2>
+<div class="grid">
+<div><h3>Social media</h3><p>Daily encouragement for a community of more than two million believers.</p></div>
+<div><h3>Apps</h3><p>Calm, beautifully made tools for spending time in Scripture, alone or together.</p></div>
+<div><h3>Community</h3><p>Resources for families, small groups and Bible studies.</p></div>
+</div>
+</section>
+
+<section id="apps">
+<p class="eb">Our apps</p>
+<div class="app">
+<div class="icon" aria-hidden="true"><span>V</span><span>I</span><span>N</span><span>E</span><span>L</span><span>O</span><span>V</span><span>E</span><span>J</span><span>O</span><span>Y</span><span>S</span><span>P</span><span>E</span><span>A</span><span>C</span><i></i></div>
+<div><h2>Scripture Word Search</h2><p>A cozy word search built on the chapters of the Bible. Find the words, then read them where they belong, discover the original Hebrew and Greek, and play the same puzzle together at Bible study or around the kitchen table.</p><span class="tag">Coming soon to iPhone and Android</span></div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<p class="eb">Contact</p>
+<h2>We&rsquo;d love to hear from you.</h2>
+<p><a href="mailto:hello@walkonwatermedia.com">hello@walkonwatermedia.com</a></p>
+</section>
+
+<footer><span>&copy; <span id="yr">2026</span> Walk on Water Media LLC</span><a href="privacy.html">Privacy policy</a></footer>
+</div>
+<script>{const y=document.getElementById("yr");y.textContent=new Date().getFullYear()}</script>
+</body></html>
